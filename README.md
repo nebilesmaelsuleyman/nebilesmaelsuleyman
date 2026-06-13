@@ -188,9 +188,7 @@ RAG pipeline enabling intelligent document processing and grounded LLM answers.
 <div align="center">
 
 🇪🇹 **Democratizing AI** for Amharic speakers  
-🤖 **Building the future** of low-resource language NLP  
-🎮 **Crafting beautiful** 3D web experiences  
-📚 **Continuous learner** in AI, Web3, and system design  
+📚 **Continuous learner** in AI, fullstack , and system design  
 🚀 **Creating impact** through code and innovation  
 
 </div>
