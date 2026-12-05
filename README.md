@@ -30,62 +30,31 @@ I'm passionate about bridging the gap between **Artificial Intelligence/NLP** an
 
 <div align="center">
 
-<table>
-<tr><td align="center"><b>💻 Languages</b></td><td><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></td></tr>
-<tr><td align="center"><b>🏗️ Backend & Databases</b></td><td><img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" /> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/MongoDB-13AA52?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" /> <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" /></td></tr>
-<tr><td align="center"><b>🎨 Frontend & UI</b></td><td><img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" /> <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" /> <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="TailwindCSS" /></td></tr>
-<tr><td align="center"><b>🤖 AI/ML & NLP</b></td><td><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" /></td></tr>
-<tr><td align="center"><b>🛠️ Tools & Platforms</b></td><td><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" /></td></tr>
-</table>
+<p><b>💻 Languages</b></p>
+<p><img src="./assets/tools/typescript.svg" width="88" alt="TypeScript" /> <img src="./assets/tools/python.svg" width="88" alt="Python" /> <img src="./assets/tools/javascript.svg" width="88" alt="JavaScript" /></p>
+<p><b>🏗️ Backend & Databases</b></p>
+<p><img src="./assets/tools/nestjs.svg" width="88" alt="NestJS" /> <img src="./assets/tools/nodejs.svg" width="88" alt="Node.js" /> <img src="./assets/tools/mongodb.svg" width="88" alt="MongoDB" /> <img src="./assets/tools/postgresql.svg" width="88" alt="PostgreSQL" /> <img src="./assets/tools/supabase.svg" width="88" alt="Supabase" /></p>
+<p><b>🎨 Frontend & UI</b></p>
+<p><img src="./assets/tools/nextjs.svg" width="88" alt="Next.js" /> <img src="./assets/tools/react.svg" width="88" alt="React" /> <img src="./assets/tools/threejs.svg" width="88" alt="Three.js" /> <img src="./assets/tools/tailwindcss.svg" width="88" alt="TailwindCSS" /></p>
+<p><b>🤖 AI/ML & NLP</b></p>
+<p><img src="./assets/tools/pytorch.svg" width="88" alt="PyTorch" /> <img src="./assets/tools/huggingface.svg" width="88" alt="Hugging Face" /> <img src="./assets/tools/tensorflow.svg" width="88" alt="TensorFlow" /> <img src="./assets/tools/langchain.svg" width="88" alt="LangChain" /></p>
+<p><b>🛠️ Tools & Platforms</b></p>
+<p><img src="./assets/tools/git.svg" width="88" alt="Git" /> <img src="./assets/tools/docker.svg" width="88" alt="Docker" /> <img src="./assets/tools/github.svg" width="88" alt="GitHub" /> <img src="./assets/tools/swagger.svg" width="88" alt="Swagger" /></p>
 
 </div>
 
 ## 🎯 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/nebilesmaelsuleyman/Fine-Tune-Amharic">🧠 Fine-Tune-Amharic</a></h3>
-<p align="center"><b>Fine-tuning XLM-RoBERTa for Amharic toxic-content &amp; child-safety classification</b></p>
-<p align="center">Using advanced LoRA/QLoRA techniques to enable safer AI for low-resource languages.</p>
-<p align="center"><img src="https://img.shields.io/badge/NLP-00D4FF?style=flat-square" alt="NLP" /> <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square" alt="Transformers" /> <img src="https://img.shields.io/badge/Amharic-E74C3C?style=flat-square" alt="Amharic" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square" alt="PyTorch" /></p>
-</td>
-<td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/nebilesmaelsuleyman/sassPersonalLearning">🎓 Hayyu - AI Learning Platform</a></h3>
-<p align="center"><b>Revolutionary AI SaaS with real-time voice tutors &amp; intelligent dashboards</b></p>
-<p align="center">Real-time AI voice tutors, progress dashboards, and lecture transcripts transforming personalized education.</p>
-<p align="center"><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square" alt="Next.js" /> <img src="https://img.shields.io/badge/AI-FF6F00?style=flat-square" alt="AI" /> <img src="https://img.shields.io/badge/Vapi-5865F2?style=flat-square" alt="Vapi" /> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square" alt="Supabase" /></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/nebilesmaelsuleyman/Inklink-backend">📖 InkLink Backend</a></h3>
-<p align="center"><b>Scalable NestJS backend for collaborative writing &amp; monetization</b></p>
-<p align="center">Social reading platform with collaborative writing and integrated wallet monetization system.</p>
-<p align="center"><img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square" alt="NestJS" /> <img src="https://img.shields.io/badge/MongoDB-13AA52?style=flat-square" alt="MongoDB" /> <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square" alt="WebSockets" /></p>
-</td>
-<td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/nebilesmaelsuleyman/Senior-Project-InkLink-frontend">✍️ InkLink Frontend</a></h3>
-<p align="center"><b>Modern collaborative writing with neural TTS (EN/Amharic)</b></p>
-<p align="center">Collaborative writing using Yjs, neural TTS support for English and Amharic, and vibrant social profiles.</p>
-<p align="center"><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square" alt="TypeScript" /> <img src="https://img.shields.io/badge/Yjs-4EC5D0?style=flat-square" alt="Yjs" /></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/nebilesmaelsuleyman/microbusinness">🗺️ Microbusiness Marketplace API</a></h3>
-<p align="center"><b>Geolocation-based marketplace with JWT &amp; Swagger documentation</b></p>
-<p align="center">Enterprise-grade REST API with JWT authentication, Swagger documentation, and MongoDB.</p>
-<p align="center"><img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square" alt="NestJS" /> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square" alt="JWT" /> <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square" alt="Swagger" /></p>
-</td>
-<td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/nebilesmaelsuleyman/Custome-RAG-System">🔍 Custom RAG System</a></h3>
-<p align="center"><b>Advanced Retrieval-Augmented Generation for grounded LLM responses</b></p>
-<p align="center">RAG pipeline enabling intelligent document processing and grounded LLM answers.</p>
-<p align="center"><img src="https://img.shields.io/badge/RAG-FF0000?style=flat-square" alt="RAG" /> <img src="https://img.shields.io/badge/LLM-00D4FF?style=flat-square" alt="LLM" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square" alt="TypeScript" /></p>
-</td>
-</tr>
-</table>
+<div align="center">
+
+<a href="https://github.com/nebilesmaelsuleyman/Fine-Tune-Amharic"><img src="./assets/projects/Fine-Tune-Amharic.svg" width="49%" alt="Fine-Tune-Amharic: Fine-tuning XLM-RoBERTa for Amharic toxic-content &amp; child-safety classification. Using advanced LoRA/QLoRA techniques to enable safer AI for low-resource languages." /></a>
+<a href="https://github.com/nebilesmaelsuleyman/sassPersonalLearning"><img src="./assets/projects/sassPersonalLearning.svg" width="49%" alt="Hayyu - AI Learning Platform: Revolutionary AI SaaS with real-time voice tutors &amp; intelligent dashboards. Real-time AI voice tutors, progress dashboards, and lecture transcripts transforming personalized education." /></a>
+<a href="https://github.com/nebilesmaelsuleyman/Inklink-backend"><img src="./assets/projects/Inklink-backend.svg" width="49%" alt="InkLink Backend: Scalable NestJS backend for collaborative writing &amp; monetization. Social reading platform with collaborative writing and integrated wallet monetization system." /></a>
+<a href="https://github.com/nebilesmaelsuleyman/Senior-Project-InkLink-frontend"><img src="./assets/projects/Senior-Project-InkLink-frontend.svg" width="49%" alt="InkLink Frontend: Modern collaborative writing with neural TTS (EN/Amharic). Collaborative writing using Yjs, neural TTS support for English and Amharic, and vibrant social profiles." /></a>
+<a href="https://github.com/nebilesmaelsuleyman/microbusinness"><img src="./assets/projects/microbusinness.svg" width="49%" alt="Microbusiness Marketplace API: Geolocation-based marketplace with JWT &amp; Swagger documentation. Enterprise-grade REST API with JWT authentication, Swagger documentation, and MongoDB." /></a>
+<a href="https://github.com/nebilesmaelsuleyman/Custome-RAG-System"><img src="./assets/projects/Custome-RAG-System.svg" width="49%" alt="Custom RAG System: Advanced Retrieval-Augmented Generation for grounded LLM responses. RAG pipeline enabling intelligent document processing and grounded LLM answers." /></a>
+
+</div>
 
 ## 📊 More Amazing Projects
 
@@ -114,7 +83,7 @@ I'm passionate about bridging the gap between **Artificial Intelligence/NLP** an
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/nebil-esmael-85846b2b8/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="https://github.com/nebilesmaelsuleyman"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a> <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/nebil-esmael-85846b2b8/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="https://github.com/nebilesmaelsuleyman"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a> <a href="mailto:your.nebilesmael10@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 **I'm always open to collaborating on AI/NLP projects, full-stack development, or discussing innovative tech solutions!**
 
